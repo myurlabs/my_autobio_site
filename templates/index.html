@@ -1,25 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Myur Devraj — Portfolio / Autobiography</title>
 
-    <!-- Inter font -->
+    <script type="text/javascript">
+        (function (l) {
+          if (l.search[1] === "/") {
+            var decoded = l.search
+              .slice(1)
+              .split("&")
+              .map(function (s) {
+                return s.replace(/~and~/g, "&");
+              })
+              .join("?");
+            window.history.replaceState(
+              null,
+              null,
+              l.pathname.slice(0, -1) + decoded + l.hash
+            );
+          }
+        })(window.location);
+    </script>
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="/style.css">
 
-    <!-- favicon -->
-    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <link rel="icon" href="/favicon.ico">
+
 </head>
 
 <body>
 
 <div id="particles-js"></div>
 
+
 <nav class="navbar">
+
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#early">Early Life</a>
@@ -28,25 +48,16 @@
     <a href="#certificates">Certificates</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
-</nav>
-    <a href="#journey">Journey</a>
-    <a href="#projects">Projects</a>
 
-    <!-- Certificates link -->
-    <a href="#certificates">Certificates</a>
-
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
 </nav>
+
 
 
 <header id="home" class="hero">
 
     <div class="hero-overlay">
 
-        <img src="{{ url_for('static', filename='myphoto.jpg') }}"
-             alt="Myur Devraj"
-             class="profile-pic">
+       <img src="/myphoto.jpg" alt="Myur Devraj" class="profile-pic">
 
         <h1>Myur Devraj</h1>
 
@@ -54,45 +65,54 @@
             <span id="typing"></span>
         </h2>
 
-       <a href="/cv-view" target="_blank" class="btn">
-    CV
-</a>
+        <a href="/cv-view" target="_blank" class="btn">
+            CV
+        </a>
+
     </div>
 
 </header>
+
+
+
 <section id="about" class="glass-card">
 
-    <h3 style="text-align:center;">About Me</h3>
+<h3 style="text-align:center;">About Me</h3>
 
-    <p>
-       I am Myur Devraj, a Computer Science and Engineering student, software and web developer, and technology entrepreneur focused on building fast, scalable, and intelligent digital solutions. I specialize in modern website development, WordPress customization and bug fixing, automation tools, and AI-powered applications, with strong expertise in HTML, CSS, JavaScript, Python, and Flask. My work emphasizes performance, clean architecture, and premium user experience. Alongside development, I create high-quality AI-generated visuals and continuously explore emerging technologies such as artificial intelligence, full-stack systems, and automation. My goal is to design impactful products, solve real-world problems, and build innovative platforms that combine technology, creativity, and precision.
-    </p>
+<p>
+I am Myur Devraj, a Computer Science and Engineering student, software and web developer, and technology entrepreneur focused on building fast, scalable, and intelligent digital solutions. I specialize in modern website development, WordPress customization and bug fixing, automation tools, and AI-powered applications, with strong expertise in HTML, CSS, JavaScript, Python, and Flask. My work emphasizes performance, clean architecture, and premium user experience. Alongside development, I create high-quality AI-generated visuals and continuously explore emerging technologies such as artificial intelligence, full-stack systems, and automation. My goal is to design impactful products, solve real-world problems, and build innovative platforms that combine technology, creativity, and precision.
+</p>
 
 </section>
 
+
+
 <section id="early" class="glass-card">
 
-    <h3>Early Life : A Story of Strength, Struggle, and Rising Again</h3>
+<h3>Early Life : A Story of Strength, Struggle, and Rising Again</h3>
 
-    <p>
-    My early life began with hope, discipline, and strong academic foundations. I studied from Class 1 to Class 10 at De Nobili School, Sindri, an ICSE-affiliated institution known for its academic rigor and strict standards. From the very beginning, education was a central part of my identity. Both of my parents were educated and deeply connected to academics—my father was a chemist, and my mother was a teacher.
-    </p>
+<p>
+My early life began with hope, discipline, and strong academic foundations. I studied from Class 1 to Class 10 at De Nobili School, Sindri, an ICSE-affiliated institution known for its academic rigor and strict standards. From the very beginning, education was a central part of my identity. Both of my parents were educated and deeply connected to academics—my father was a chemist, and my mother was a teacher. Growing up in such an environment naturally shaped my mindset toward learning, discipline, and responsibility. During my primary school years, especially from Class 1 to Class 4, I consistently performed at the highest level and was the class topper. Those years were filled with confidence, appreciation, and a sense of purpose. I believed strongly in my abilities and felt that my future would be shaped by my dedication and hard work.
+</p>
+<p>
+However, as I progressed into higher classes, my life began to change in ways I never expected. From around Class 6 onward, I faced a series of challenges that deeply affected my emotional and mental well-being. Some classmates targeted me repeatedly, creating situations that isolated and troubled me. Instead of experiencing school as a safe and encouraging place, I often felt trapped in circumstances beyond my control. There were moments of humiliation, false accusations, and constant pressure that made it difficult to focus on studies the way I once had. At the same time, strict discipline at home, although intended to guide me toward success, sometimes felt overwhelming and emotionally painful. These combined experiences created a period of darkness and confusion in my life. Yet, even during those difficult years, a small part of me refused to give up completely. That inner voice continued to remind me that my story was not finished.
+</p>
 
-    <p>
-    During my primary school years, especially from Class 1 to Class 4, I consistently performed at the highest level and was the class topper. Those years were filled with confidence, appreciation, and a sense of purpose. I believed strongly in my abilities and felt that my future would be shaped by my dedication and hard work.
-    </p>
+<p>
+By the time I reached Classes 11 and 12, my challenges had evolved but did not disappear. I continued my studies and completed my higher secondary education in 2023. During this phase, I experienced emotional setbacks that tested my resilience in new ways. I formed deep emotional attachments and placed trust in people, only to face separation and disappointment later. These experiences left me questioning my self-worth and my direction. At the same time, I also faced social pressures and judgment from peers. Being different—whether in personality, appearance, or ambition—often attracted attention that was not always positive. These moments of rejection and loneliness were painful, but they also forced me to look inward and discover strength that I did not know I possessed.
+</p>
 
-    <p>
-    However, as I progressed into higher classes, my life began to change in ways I never expected. From around Class 6 onward, I faced a series of challenges that deeply affected my emotional and mental well-being. These experiences created a period of darkness and confusion in my life. Yet, even during those difficult years, a small part of me refused to give up completely.
-    </p>
+<p>
+After completing Class 12, I made one of the most important decisions of my life: I took a drop year to prepare for engineering entrance examinations. This was not just an academic decision—it was a decision to rebuild myself completely. During that year, I faced my fears, confronted my past, and began transforming my mindset. I dedicated myself to preparation, self-discipline, and personal growth. I worked on my physical health, my mental strength, and my academic focus. Instead of allowing my past experiences to define me as weak, I used them as fuel to become stronger. Every setback I had faced became a reminder of why I needed to succeed. Every moment of pain became a source of motivation. That year became the turning point of my life—the moment when I stopped seeing myself as a victim of circumstances and started seeing myself as the creator of my future.
+</p>
 
-    <p>
-    After completing Class 12, I made one of the most important decisions of my life: I took a drop year to prepare for engineering entrance examinations. This was not just an academic decision—it was a decision to rebuild myself completely. I worked on my physical health, mental strength, and academic focus, transforming pain into motivation.
-    </p>
+<p>
+Today, I stand as an engineering student, pursuing my journey in Computer Science and Engineering. Reaching this point was not easy. It was the result of years of struggle, resilience, and unwavering determination. There were times when I felt alone, misunderstood, and broken, but I never allowed those moments to become the end of my story. Instead, they became the foundation of my strength. My journey proves that circumstances do not define a person—choices do. Pain does not determine destiny—persistence does. Every challenge I faced shaped my character, strengthened my mind, and prepared me for the future ahead.
+</p>
 
-    <p>
-    Today, I stand as an engineering student pursuing Computer Science and Engineering. My journey is not just about academic success—it is about resilience, transformation, and hope. Every challenge strengthened my character and prepared me for the future I am building now.
-    </p>
+<p>
+My story is not just about academic success; it is about survival, transformation, and hope. It is a reminder that even when life pushes someone into darkness, they still have the power to rise. No matter how difficult the past may be, the future remains unwritten. I continue to move forward with determination, carrying the lessons of my past and the vision of a better future. My goal is not only to succeed for myself but also to prove that no struggle is greater than human willpower. From a young class topper to a student who faced immense adversity, and now to an engineering student building a new future—my journey stands as evidence that resilience, courage, and belief can turn even the hardest battles into the strongest victories.
+</p>
 
 </section>
 
@@ -105,25 +125,23 @@
 <p>
 My engineering journey began not as a moment of comfort, but as a continuation of the struggles that had already shaped my life. When I entered my first year of engineering in Computer Science, I carried with me not only my dreams but also the emotional weight of my past. I had fought hard to reach this point, and I knew that engineering was not just a degree for me—it was a second chance to redefine my identity. However, the beginning was far from easy. Living away from home in hostels and PG accommodations brought new challenges. Adjusting to a new environment, new people, and a completely different academic system required strength and patience. There were times when I faced isolation and misunderstanding. Some people judged me without knowing my story. Some underestimated me, assuming that I lacked the strength, confidence, or capability to achieve anything significant. Their perception of me was shaped by what they saw on the surface, not by the resilience I had built within.
 </p>
-
 <p>
 There were moments when the environment around me became mentally exhausting. Living in hostels and PGs meant constantly adapting to uncomfortable conditions, distractions, and sometimes negative behavior from others. Instead of receiving encouragement, I occasionally faced disrespect, neglect, and emotional pressure. Many people considered me weak because I did not react aggressively or seek attention. They mistook my silence for weakness. They did not realize that silence can also be a form of strength. I chose not to waste my energy proving myself through words. Instead, I made a decision to prove myself through actions. Deep inside, I knew that my potential was real, even if others could not see it yet.
 </p>
-
 <p>
-During this period, I began focusing intensely on self-development. I worked on my technical skills, programming knowledge, and logical thinking. I spent countless hours learning, practicing, and improving myself silently. While others were busy forming opinions about me, I was busy building my future. I understood that true strength does not always appear loudly—it grows quietly through discipline, consistency, and belief. Every line of code I wrote, every concept I learned, and every challenge I solved became a step toward rebuilding my confidence.
+During this period, I began focusing intensely on self-development. I worked on my technical skills, programming knowledge, and logical thinking. I spent countless hours learning, practicing, and improving myself silently. While others were busy forming opinions about me, I was busy building my future. I understood that true strength does not always appear loudly—it grows quietly through discipline, consistency, and belief. Every line of code I wrote, every concept I learned, and every challenge I solved became a step toward rebuilding my confidence. I did not allow the negativity around me to stop my progress. Instead, I used it as motivation. Every moment someone doubted me became a reason to work harder. Every time someone underestimated me, it strengthened my determination to rise beyond their expectations.
 </p>
-
 <p>
-One of the most defining moments of my engineering journey came when my dedication and silent effort finally turned into visible achievement. Through continuous learning and deep focus on software development, I participated in a competitive technical environment connected with IIT Kanpur. When the results were announced and I secured first prize in software development, it became more than just an award—it became proof of my transformation. It validated every sleepless night, every moment of doubt, and every silent sacrifice I had made.
+One of the most defining moments of my engineering journey came when my dedication and silent effort finally turned into visible achievement. Through continuous learning and deep focus on software development, I participated in a competitive technical environment connected with IIT Kanpur. Competing at that level required courage, preparation, and belief in my abilities. I faced highly capable participants, many of whom came from strong academic and technical backgrounds. Yet, I did not let fear control me. I trusted the skills I had built through persistence. When the results were announced and I secured first prize in software development, it became more than just an award—it became proof of my transformation. It was a moment that validated every sleepless night, every moment of doubt, and every silent sacrifice I had made. It proved that the person others once considered weak was capable of standing among the best.
 </p>
-
 <p>
-This achievement was not only a personal victory but also a turning point in how I saw myself. It reminded me that true potential depends on internal belief and relentless effort. Strength is defined by the ability to endure hardship, remain focused during adversity, and continue moving forward even when no one believes in you.
+This achievement was not only a personal victory but also a turning point in how I saw myself. For years, I had been underestimated, misunderstood, and overlooked. But that moment reminded me that true potential does not depend on external validation—it depends on internal belief and relentless effort. I realized that strength is not defined by how loudly someone speaks or how aggressively they react. Strength is defined by the ability to endure hardship, remain focused during adversity, and continue moving forward even when no one believes in you. My journey taught me that weakness is often just a temporary phase, not a permanent identity. Every person has a moment when their time arrives, but only those who continue working during their hardest days are able to recognize it.
 </p>
-
 <p>
-Today, as I complete my first year of engineering, I stand with a completely different mindset. The struggles I faced did not break me—they strengthened me. My engineering journey is not just about earning a degree—it is about proving that determination and belief can transform any life into a story of strength and achievement.
+Today, as I complete my first year of engineering, I stand with a completely different mindset than the person who first entered this journey. I have learned to trust myself, to value my growth, and to believe in the power of silent hard work. The struggles I faced in hostels, the misunderstandings from others, and the emotional battles I endured did not break me—they strengthened me. They shaped my character and prepared me for greater challenges ahead. I now understand that success is not built in comfortable moments. It is built during the times when everything feels uncertain, when motivation is low, and when the only thing that keeps you moving forward is your inner belief.
+</p>
+<p>
+My message to the world, and especially to those who feel weak or underestimated, is simple: never define yourself by the opinions of others. Strength is not always visible. Sometimes, the quietest person in the room is building the strongest future. There was a time when people believed I would never achieve anything extraordinary, but today I am proving them wrong through my actions. My journey is still continuing, and I know there will be many more challenges ahead. But now, I face them with confidence, resilience, and clarity. I am no longer the person shaped by fear or doubt. I am the person shaped by perseverance, discipline, and purpose. My engineering journey is not just about earning a degree—it is about proving that no matter how difficult the past may be, determination and belief can transform any life into a story of strength, achievement, and inspiration.
 </p>
 
 </section>
@@ -132,85 +150,64 @@ Today, as I complete my first year of engineering, I stand with a completely dif
 
 <section id="projects" class="glass-card">
 
-    <h3>Projects</h3>
+<h3>Projects</h3>
 
-    <div class="projects-grid">
+<div class="projects-grid">
 
-        <article class="proj-card">
-            <img src="{{ url_for('static', filename='project1.jpg') }}">
-            <h4>Project One</h4>
-            <p>
-Tech:<br>
+<article class="proj-card">
+<img src="/project1.jpg">
+<h4>Project One</h4>
+<p>
 HTML — 61.9%<br>
 Python — 28.8%<br>
 CSS — 9.3%
 </p>
-        </article>
+</article>
 
-        <article class="proj-card">
-            <img src="{{ url_for('static', filename='project2.jpg') }}">
-            <h4>Project Two</h4>
-           <p>
-Tech:<br>
+<article class="proj-card">
+<img src="/project2.jpg">
+<h4>Project Two</h4>
+<p>
 TypeScript — 85.6%<br>
 Python — 13.4%<br>
 Other — 1.0%
 </p>
-        </article>
+</article>
 
-        <article class="proj-card">
-            <img src="{{ url_for('static', filename='project3.jpg') }}">
-            <h4>Project Three</h4>
-          <p>
-Tech:<br>
+<article class="proj-card">
+<img src="/project3.jpg">
+<h4>Project Three</h4>
+<p>
 TypeScript — 97.8%<br>
 CSS — 1.7%<br>
 HTML — 0.5%
 </p>
-        </article>
+</article>
 
-    </div>
+</div>
 
 </section>
 
 
 
-<!-- ============================= -->
-<!-- CERTIFICATES SECTION (FIXED) -->
-<!-- ============================= -->
-
 <section id="certificates" class="glass-card">
 
-    <h3 style="text-align:center;">Certificates</h3>
+<h3 style="text-align:center;">Certificates</h3>
 
-    <div class="cert-grid">
+<div class="cert-card">
 
-        <!-- MAIN CERTIFICATE -->
-        <div class="cert-card">
+<img src="/certificate1.jpg"
+style="display:block;margin:auto;max-width:700px;width:100%;border-radius:12px;box-shadow:0 0 25px rgba(0,255,204,0.4);">
 
-            <img
-            src="{{ url_for('static', filename='certificate1.jpg') }}"
-            alt="Certificate"
-            style="
-                display:block;
-                margin:auto;
-                max-width:700px;
-                width:100%;
-                border-radius:12px;
-                box-shadow:0 0 25px rgba(0,255,204,0.4);
-            ">
+<h4 style="text-align:center;margin-top:15px;">
+First Prize in Software Development
+</h4>
 
-            <h4 style="text-align:center; margin-top:15px;">
-                First Prize in Software Development
-            </h4>
+<p style="text-align:center;">
+IIT Kanpur • 2026
+</p>
 
-            <p style="text-align:center;">
-                IIT Kanpur • 2026
-            </p>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
@@ -218,24 +215,25 @@ HTML — 0.5%
 
 <section id="skills" class="glass-card">
 
-    <h3>Skills</h3>
+<h3>Skills</h3>
 
-    <div class="skills-grid">
+<div class="skills-grid">
 
-        <div>💻 Python</div>
-        <div>🤖 Python Automation</div>
-        <div>🌐 Web Development</div>
-        <div>⚡ Full Stack Development</div>
-        <div>🐞 Web Bug Fixing</div>
-        <div>🖥 Software Development</div>
-        <div>🎨 Digital Art</div>
-        <div>🧱 HTML</div>
-        <div>🎨 CSS</div>
-        <div>⚡ JavaScript</div>
-        <div>🧠 Problem Solving</div>
-        <div>🛠 WordPress</div>
+<div>💻 Python</div>
+<div>🤖 Python Automation</div>
+<div>🌐 Web Development</div>
+<div>⚡ Full Stack</div>
+<div>🐞 Bug Fixing</div>
+<div>🖥 Software Dev</div>
+<div>🎨 Digital Art</div>
+<div>HTML</div>
+<div>CSS</div>
+<div>⚡ JavaScript</div>
+<div>🧠 Problem Solving</div>
+<div>🛠️ WordPress</div>
 
-    </div>
+
+</div>
 
 </section>
 
@@ -243,32 +241,20 @@ HTML — 0.5%
 
 <section id="contact" class="glass-card">
 
-    <h3>Let's Connect</h3>
+<h3>Let's Connect</h3>
 
-    <form method="POST" action="/send" class="contact-form">
+<form method="POST" action="/send" class="contact-form">
 
-        <input type="text"
-               name="name"
-               placeholder="Your name"
-               required>
+<input type="text" name="name" placeholder="Your name" required>
+<input type="email" name="email" placeholder="Your email" required>
 
-        <input type="email"
-               name="email"
-               placeholder="Your email"
-               required>
+<textarea name="message" placeholder="Message" rows="5" required></textarea>
 
-        <textarea
-            name="message"
-            placeholder="Message"
-            rows="5"
-            required>
-        </textarea>
+<button type="submit" class="btn">
+Send Message
+</button>
 
-        <button type="submit" class="btn">
-            Send Message
-        </button>
-
-    </form>
+</form>
 
 </section>
 
@@ -276,20 +262,19 @@ HTML — 0.5%
 
 <footer>
 
-    <div class="social-icons">
+<div class="social-icons">
 
-        <a href="https://github.com/myurlabs" target="_blank">
-            <img src="{{ url_for('static', filename='github.png') }}">
-        </a>
-
-       <a href="https://www.linkedin.com/in/myur-devraj-9267883b3/" target="_blank">
-    <img src="{{ url_for('static', filename='linkedin.png') }}">
+<a href="https://github.com/myurlabs" target="_blank">
+<img src="/github.png">
 </a>
 
+<a href="https://www.linkedin.com/in/myur-devraj-9267883b3/" target="_blank">
+<img src="/linkedin.png">
+</a>
 
-    </div>
+</div>
 
-    <p>© 2026 Myur Devraj</p>
+<p>© 2026 Myur Devraj</p>
 
 </footer>
 
@@ -298,36 +283,34 @@ HTML — 0.5%
 <script src="https://cdn.jsdelivr.net/gh/VincentGarreau/particles.js/particles.js"></script>
 
 
+
 <button id="toggleAnimation" class="anim-btn">
 ⏸ Stop Animation
 </button>
 
 
-<!-- ================= AI BUTTON ================= -->
 
-<div id="aiButton" onclick="toggleChat()">
-🤖
-</div>
-
+<div id="aiButton" onclick="toggleChat()">🤖</div>
 
 <div id="chatWindow">
 
-    <div id="chatHeader">
-        Myur AI
-        <span onclick="toggleChat()" style="float:right; cursor:pointer;">✖</span>
-    </div>
+<div id="chatHeader">
+Myur AI
+<span onclick="toggleChat()" style="float:right;cursor:pointer;">✖</span>
+</div>
 
-    <div id="chatMessages"></div>
+<div id="chatMessages"></div>
 
-    <div id="chatInputArea">
-        <input type="text" id="chatInput" placeholder="Ask Myur AI..." />
-        <button onclick="sendMessage()">Send</button>
-    </div>
+<div id="chatInputArea">
+<input type="text" id="chatInput" placeholder="Ask Myur AI...">
+<button onclick="sendMessage()">Send</button>
+</div>
 
 </div>
 
 
-<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+<script src="/script.js"></script>
 
 </body>
 </html>

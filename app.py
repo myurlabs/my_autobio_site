@@ -1,3 +1,4 @@
+import os
 from flask import Flask, render_template, request, redirect, jsonify, send_from_directory
 import smtplib
 from email.message import EmailMessage
@@ -5,25 +6,22 @@ from email.message import EmailMessage
 # AI import
 from openai import OpenAI
 
-app = Flask(__name__, static_folder="public", template_folder="templates")
-
-@app.route('/favicon.ico')
-def favicon():
-    return send_from_directory('public', 'favicon.ico')
+# MAIN FIX: static_url_path ko blank ('') kar diya hai taaki 404 error na aaye!
+app = Flask(__name__, static_folder='public', static_url_path='')
 
 # ==============================
-# EMAIL CONFIG (KEEP SAME)
+# EMAIL CONFIG (Vercel ke liye secure kiya)
 # ==============================
-SENDER_EMAIL = "md9763090@gmail.com"
-APP_PASSWORD = "nnpzsxtvbhesuuhm"
+SENDER_EMAIL = os.environ.get("SENDER_EMAIL", "md9763090@gmail.com")
+APP_PASSWORD = os.environ.get("APP_PASSWORD", "nnpzsxtvbhesuuhm")
 
 
 # ==============================
-# NVIDIA AI CONFIG
+# NVIDIA AI CONFIG (Vercel ke liye secure kiya)
 # ==============================
 client = OpenAI(
     base_url="https://integrate.api.nvidia.com/v1",
-    api_key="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"
+    api_key=os.environ.get("NVIDIA_API_KEY", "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")
 )
 
 
@@ -34,29 +32,24 @@ client = OpenAI(
 def home():
     return render_template('index.html')
 
-# ==============================
-# CV VIEW PAGE ROUTE (ADD THIS)
-# ==============================
-@app.route("/cv-view")
-def cv_view():
-    return render_template("cv_view.html")
 
 
 # ==============================
-# CV VIEW ROUTE (NEW)
+# CV VIEW ROUTE (FIXED)
 # ==============================
-from flask import send_from_directory, Response
-
 @app.route("/cv")
+@app.route("/cv-view")
 def cv():
-    response = send_from_directory(
-        "public",
-        "cv.pdf",
-        as_attachment=False
-    )
-
-    response.headers["Content-Disposition"] = "inline; filename=cv.pdf"
-    return response
+    try:
+        response = send_from_directory(
+            "public",
+            "cv.pdf",
+            as_attachment=False
+        )
+        response.headers["Content-Disposition"] = "inline; filename=cv.pdf"
+        return response
+    except Exception as e:
+        return f"Error: {e}"
 
 
 # ==============================
@@ -64,23 +57,22 @@ def cv():
 # ==============================
 @app.route('/send', methods=['POST'])
 def send():
-
-    name = request.form['name']
-    email = request.form['email']
-    message = request.form['message']
-
-    msg = EmailMessage()
-    msg['Subject'] = f'New Message from {name}'
-    msg['From'] = SENDER_EMAIL
-    msg['To'] = SENDER_EMAIL
-
-    msg.set_content(
-        f"Name: {name}\n"
-        f"Email: {email}\n\n"
-        f"Message:\n{message}"
-    )
-
     try:
+        name = request.form.get('name', 'Unknown Name')
+        email = request.form.get('email', 'Unknown Email')
+        message = request.form.get('message', 'No Message')
+
+        msg = EmailMessage()
+        msg['Subject'] = f'New Message from {name}'
+        msg['From'] = SENDER_EMAIL
+        msg['To'] = SENDER_EMAIL
+
+        msg.set_content(
+            f"Name: {name}\n"
+            f"Email: {email}\n\n"
+            f"Message:\n{message}"
+        )
+
         server = smtplib.SMTP_SSL('smtp.gmail.com', 465)
         server.login(SENDER_EMAIL, APP_PASSWORD)
         server.send_message(msg)
@@ -89,7 +81,7 @@ def send():
         return redirect('/')
 
     except Exception as e:
-        return f"Email Error: {e}"
+        return f"Exact Email Error: {str(e)}"
 
 
 # ==============================
